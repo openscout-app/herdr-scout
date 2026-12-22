@@ -36,7 +36,7 @@ herdr actions: ask an agent, ask about the selection, and open the Scout feed.
 
 ## Commits and pull requests
 
-- Commit subjects use gitmoji: `✨ Add a reply action to the feed`.
+- Commit subjects are plain sentences, without gitmoji: `Add a reply action to the feed`.
 - Do not add AI co-author trailers or "Generated with" lines.
 - Push a branch to `openscout-app/herdr-scout` and open a pull request into
   `main`.
